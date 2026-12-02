@@ -1,8 +1,8 @@
-# Rayane Mahfoudy
+# MrAverageUser
 
 ### Geography
 
-I live in the city of Casablanca, in the country of Morocco
+I live in the United States of America
 
 ### Reading
 
